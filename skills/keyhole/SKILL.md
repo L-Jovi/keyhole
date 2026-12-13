@@ -39,8 +39,9 @@ user run the command in a normal terminal.
 
 - `"ready": true` means the tunnel runtime is up on this machine. It is not proof that ChatGPT can call the
   server; only a real call in ChatGPT is.
-- A failed start disables all grants and reports the cause. Fix the cause (setup, client version, symlinked
-  path, macOS folder permission), then `keyhole resume --all`.
+- A failed start disables sharing. Report the cause and the fix. Leave folders disabled until the
+  user requests resumption. Use `keyhole resume NAME` for the requested folders and reserve
+  `keyhole resume --all` for an explicit request to resume every saved folder.
 - Five read tools and seven write tools exist remotely. Adding folders never needs a Refresh in ChatGPT;
   only a change of tool definitions does.
 - `keyhole setup` is interactive and handles the key with hidden input. Never ask for, read, or print the
